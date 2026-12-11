@@ -1,0 +1,6 @@
+### MRI Stroke Prediction Test
+
+POST http://127.0.0.1:5000/predict-mri
+Content-Type: multipart/form-data
+
+file=@test_mri.jpg
